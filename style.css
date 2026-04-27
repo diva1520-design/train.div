@@ -1,0 +1,9 @@
+body{
+    background-color: rgb(213, 233, 167);
+}
+img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    vertical-align: middle; /* Keeps them aligned on the same baseline */
+  }
